@@ -30,6 +30,7 @@ public class CartPage {
 
     public CheckoutPage checkout() {
         wait.until(ExpectedConditions.elementToBeClickable(checkoutButton)).click();
+        wait.until(ExpectedConditions.urlContains("checkout-step-one.html"));
         return new CheckoutPage();
     }
 }
