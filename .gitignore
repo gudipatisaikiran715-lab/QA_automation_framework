@@ -1,0 +1,8 @@
+target/
+test-output/
+.classpath-cache/
+.settings/org.eclipse.m2e.core.prefs
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
